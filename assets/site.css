@@ -139,7 +139,11 @@ section + section { margin-top: 2.5rem; }
   justify-content: space-between;
   gap: 1rem;
 }
-.section-heading { padding-bottom: .75rem; border-bottom: 1px solid var(--line); }
+.section-heading {
+  background: var(--soft);
+  padding: .75rem 1rem;
+  border-bottom: 1px solid var(--line);
+}
 .section-heading a { gap: .35rem; font-size: .9rem; white-space: nowrap; font-weight: 700; }
 .section-heading svg { width: 1rem; }
 .section-heading a:hover { text-decoration: underline; }
@@ -185,6 +189,7 @@ dd { padding: .25rem 0 1.5rem; border-bottom: 1px solid var(--line); }
   main { padding: 2.25rem 0; flex: 1; }
   .intro { font-size: 1.05rem; }
   h2 { font-size: 1.2rem; }
+  .section-heading { padding-inline: .75rem; gap: .5rem; }
   .project { gap: .75rem; }
   .job { align-items: start; flex-direction: column; gap: .25rem; }
 }
