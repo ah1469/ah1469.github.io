@@ -21,7 +21,8 @@ from reportlab.platypus import (
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "output" / "pdf" / "Adam_Hemmouda_Resume_Public.pdf"
+# Keep generated drafts separate from the supplied public PDF.
+OUTPUT = ROOT / "tmp" / "pdfs" / "Adam_Hemmouda_Resume_Draft.pdf"
 FONT_DIR = ROOT / "assets" / "fonts"
 
 FONT_REGULAR = "LiberationSans"

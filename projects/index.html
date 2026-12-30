@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Selected projects in FPGA stereo vision, engineering approvals and control panel manufacturing.">
+    <meta name="description" content="Adam Hemmouda’s projects in exoskeleton research, FPGA stereo vision, engineering approvals and control panel labeling.">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <title>Projects | Adam Hemmouda</title>
@@ -11,7 +11,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://adamhemmouda.com/projects/">
     <meta property="og:title" content="Projects | Adam Hemmouda">
-    <meta property="og:description" content="Selected projects in FPGA stereo vision, engineering approvals and control panel manufacturing.">
+    <meta property="og:description" content="Adam Hemmouda’s projects in exoskeleton research, FPGA stereo vision, engineering approvals and control panel labeling.">
     <meta property="og:image" content="https://adamhemmouda.com/assets/official-website.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1734">
@@ -29,11 +29,12 @@
         <a href="/experience/">Experience</a>
         <a href="/skills/">Skills</a>
       </nav>
-      <a class="resume" href="/output/pdf/Adam_Hemmouda_Resume_Public.pdf?v=8" download aria-label="Download résumé (PDF)"><svg aria-hidden="true"><use href="/assets/icons.svg#download"></use></svg> Résumé</a>
+      <a class="resume" href="/output/pdf/Adam_Hemmouda_Resume_Public.pdf?v=72f1040a" download aria-label="Download résumé (PDF)"><svg aria-hidden="true"><use href="/assets/icons.svg#download"></use></svg> Résumé</a>
     </header>
     <aside>
       <nav aria-label="On this page">
         <h2>On this page</h2>
+        <a href="#exoskeleton"><svg aria-hidden="true"><use href="/assets/icons.svg#flow"></use></svg> Exoskeleton</a>
         <a href="#tracker"><svg aria-hidden="true"><use href="/assets/icons.svg#chip"></use></svg> FPGA tracker</a>
         <a href="#approvals"><svg aria-hidden="true"><use href="/assets/icons.svg#flow"></use></svg> Engineering approvals</a>
         <a href="#labels"><svg aria-hidden="true"><use href="/assets/icons.svg#qr"></use></svg> Panel labeling</a>
@@ -47,9 +48,13 @@
     </aside>
     <main id="main">
       <h1>Projects</h1>
+      <article id="exoskeleton">
+        <h2>Lower-limb exoskeleton for infantry mobility</h2>
+        <p>I’m studying how a powered exoskeleton could transfer the weight of a soldier’s pack to the ground. I’m comparing earlier designs and evaluating hydraulic actuation powered by a hydrogen fuel cell and a lithium-ion battery.</p>
+      </article>
       <article id="tracker">
         <h2>FPGA tennis ball tracker</h2>
-        <p>I used two cameras and a Snickerdoodle FPGA to track a tennis ball in 3D. I wrote the image processing logic in VHDL, modeled the camera geometry in MATLAB and simulated trajectories in Blender.</p>
+        <p>Our six-person capstone team used two simulated camera views to track a tennis ball in 3D and determine whether shots landed in bounds. I implemented Sobel edge detection and ball-center calculations in VHDL and tested the results against known ball positions.</p>
       </article>
       <article id="approvals">
         <h2>Engineering approvals</h2>
