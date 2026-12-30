@@ -5,37 +5,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Selected projects in FPGA stereo vision, engineering approvals and control panel manufacturing.">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <title>Projects | Adam Hemmouda</title>
     <link rel="canonical" href="https://adamhemmouda.com/projects/">
+    <link rel="stylesheet" href="/assets/site.css">
   </head>
   <body>
-    <nav aria-label="Main">
-      <a href="/">Home</a> |
-      <a href="/projects/" aria-current="page">Projects</a> |
-      <a href="/experience/">Experience</a> |
-      <a href="/skills/">Skills</a>
-    </nav>
-    <main>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="/"><svg aria-hidden="true"><use href="/assets/icons.svg#mark"></use></svg> Adam Hemmouda</a>
+      <nav aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/projects/" aria-current="page">Projects</a>
+        <a href="/experience/">Experience</a>
+        <a href="/skills/">Skills</a>
+      </nav>
+      <a class="resume" href="/output/pdf/Adam_Hemmouda_Resume_Public.pdf?v=8" download aria-label="Download résumé (PDF)"><svg aria-hidden="true"><use href="/assets/icons.svg#download"></use></svg> Résumé</a>
+    </header>
+    <aside>
+      <nav aria-label="On this page">
+        <h2>On this page</h2>
+        <a href="#tracker"><svg aria-hidden="true"><use href="/assets/icons.svg#chip"></use></svg> FPGA tracker</a>
+        <a href="#approvals"><svg aria-hidden="true"><use href="/assets/icons.svg#flow"></use></svg> Engineering approvals</a>
+        <a href="#labels"><svg aria-hidden="true"><use href="/assets/icons.svg#qr"></use></svg> Panel labeling</a>
+      </nav>
+      <div class="contact">
+        <h2>Contact</h2>
+        <!--email_off--><a href="mailto:ah1469@rit.edu"><svg aria-hidden="true"><use href="/assets/icons.svg#mail"></use></svg> Email <svg aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a><!--/email_off-->
+        <a href="https://www.linkedin.com/in/ah1469/" rel="me noreferrer"><svg aria-hidden="true"><use href="/assets/icons.svg#linkedin"></use></svg> LinkedIn <svg aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a>
+        <a href="https://github.com/ah1469" rel="me noreferrer"><svg aria-hidden="true"><use href="/assets/icons.svg#github"></use></svg> GitHub <svg aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a>
+      </div>
+    </aside>
+    <main id="main">
       <h1>Projects</h1>
-      <article>
+      <article id="tracker">
         <h2>FPGA tennis ball tracker</h2>
         <p>I used two cameras and a Snickerdoodle FPGA to track a tennis ball in 3D. I wrote the image processing logic in VHDL, modeled the camera geometry in MATLAB and simulated trajectories in Blender.</p>
       </article>
-      <article>
+      <article id="approvals">
         <h2>Engineering approvals</h2>
         <p>I replaced paper sign-offs with a TCP/IP application that assigns reviewers, records decisions in SQL and sends email notifications.</p>
       </article>
-      <article>
+      <article id="labels">
         <h2>Control panel labeling</h2>
         <p>I built a Python tool that prints QR labels in the correct layout for each control panel model.</p>
       </article>
-      <p><a href="/output/pdf/Adam_Hemmouda_Resume_Public.pdf?v=8" download>Download résumé (PDF)</a></p>
     </main>
-    <footer>
-      <!--email_off--><a href="mailto:ah1469@rit.edu">ah1469@rit.edu</a><!--/email_off--> |
-      <a href="https://www.linkedin.com/in/ah1469/" rel="me noreferrer">LinkedIn</a> |
-      <a href="https://github.com/ah1469" rel="me noreferrer">GitHub</a>
-    </footer>
   </body>
 </html>

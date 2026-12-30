@@ -2,11 +2,11 @@
 
 Personal portfolio for Adam Hemmouda, published with GitHub Pages.
 
-The portfolio uses plain HTML with browser defaults. Projects, experience, and skills each have a dedicated route, and the public résumé is available on every page. The pages load no CSS or JavaScript. The old service worker URL serves a one-time cleanup for browsers that cached the previous site.
+The four static HTML pages share `assets/site.css` and `assets/icons.svg`. The top bar links to each page and the public résumé. The sidebar links to sections on the current page and lists contact options. On small screens the contact links move below the content. No JavaScript is required. The old service worker URL serves a one-time cleanup for browsers that cached the previous site.
 
 ## Typography
 
-The public résumé uses Liberation Sans 2.1.5. The font files are redistributed under the SIL Open Font License 1.1 with the notice and license at `assets/fonts/LICENSE-Liberation-Sans.txt`.
+The site and public résumé use Liberation Sans 2.1.5. The font files are redistributed under the SIL Open Font License 1.1 with the notice and license at `assets/fonts/LICENSE-Liberation-Sans.txt`.
 
 ## Local preview
 

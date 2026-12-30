@@ -5,32 +5,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Adam Hemmouda’s skills in embedded systems, FPGA design, electronics, software and networking.">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <title>Skills | Adam Hemmouda</title>
     <link rel="canonical" href="https://adamhemmouda.com/skills/">
+    <link rel="stylesheet" href="/assets/site.css">
   </head>
   <body>
-    <nav aria-label="Main">
-      <a href="/">Home</a> |
-      <a href="/projects/">Projects</a> |
-      <a href="/experience/">Experience</a> |
-      <a href="/skills/" aria-current="page">Skills</a>
-    </nav>
-    <main>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="/"><svg aria-hidden="true"><use href="/assets/icons.svg#mark"></use></svg> Adam Hemmouda</a>
+      <nav aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/projects/">Projects</a>
+        <a href="/experience/">Experience</a>
+        <a href="/skills/" aria-current="page">Skills</a>
+      </nav>
+      <a class="resume" href="/output/pdf/Adam_Hemmouda_Resume_Public.pdf?v=8" download aria-label="Download résumé (PDF)"><svg aria-hidden="true"><use href="/assets/icons.svg#download"></use></svg> Résumé</a>
+    </header>
+    <aside>
+      <nav aria-label="On this page">
+        <h2>On this page</h2>
+        <a href="#embedded"><svg aria-hidden="true"><use href="/assets/icons.svg#chip"></use></svg> Embedded systems</a>
+        <a href="#fpga"><svg aria-hidden="true"><use href="/assets/icons.svg#chip"></use></svg> FPGA design</a>
+        <a href="#electronics"><svg aria-hidden="true"><use href="/assets/icons.svg#flow"></use></svg> Signals & electronics</a>
+        <a href="#software"><svg aria-hidden="true"><use href="/assets/icons.svg#code"></use></svg> Software & tools</a>
+        <a href="#networking"><svg aria-hidden="true"><use href="/assets/icons.svg#flow"></use></svg> Networking</a>
+      </nav>
+      <div class="contact">
+        <h2>Contact</h2>
+        <!--email_off--><a href="mailto:ah1469@rit.edu"><svg aria-hidden="true"><use href="/assets/icons.svg#mail"></use></svg> Email <svg aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a><!--/email_off-->
+        <a href="https://www.linkedin.com/in/ah1469/" rel="me noreferrer"><svg aria-hidden="true"><use href="/assets/icons.svg#linkedin"></use></svg> LinkedIn <svg aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a>
+        <a href="https://github.com/ah1469" rel="me noreferrer"><svg aria-hidden="true"><use href="/assets/icons.svg#github"></use></svg> GitHub <svg aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a>
+      </div>
+    </aside>
+    <main id="main">
       <h1>Technical skills</h1>
       <dl>
-        <dt>Embedded systems</dt><dd>C/C++, microcontrollers, RTOS</dd>
-        <dt>FPGA design</dt><dd>VHDL, HDL simulation, Quartus II</dd>
-        <dt>Signals &amp; electronics</dt><dd>DSP, RF PCB design, signal conditioning</dd>
-        <dt>Software &amp; tools</dt><dd>Python, MATLAB, Git</dd>
-        <dt>Networking</dt><dd>TCP/IP, LAN/WAN</dd>
+        <dt id="embedded">Embedded systems</dt><dd>C/C++, microcontrollers, RTOS</dd>
+        <dt id="fpga">FPGA design</dt><dd>VHDL, HDL simulation, Quartus II</dd>
+        <dt id="electronics">Signals &amp; electronics</dt><dd>DSP, RF PCB design, signal conditioning</dd>
+        <dt id="software">Software &amp; tools</dt><dd>Python, MATLAB, Git</dd>
+        <dt id="networking">Networking</dt><dd>TCP/IP, LAN/WAN</dd>
       </dl>
-      <p><a href="/output/pdf/Adam_Hemmouda_Resume_Public.pdf?v=8" download>Download résumé (PDF)</a></p>
     </main>
-    <footer>
-      <!--email_off--><a href="mailto:ah1469@rit.edu">ah1469@rit.edu</a><!--/email_off--> |
-      <a href="https://www.linkedin.com/in/ah1469/" rel="me noreferrer">LinkedIn</a> |
-      <a href="https://github.com/ah1469" rel="me noreferrer">GitHub</a>
-    </footer>
   </body>
 </html>
