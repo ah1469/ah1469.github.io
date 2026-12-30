@@ -2,7 +2,7 @@
 
 Personal portfolio for Adam Hemmouda, published with GitHub Pages.
 
-The site is a dependency-free static web app with responsive layouts, an installable web manifest, offline caching, and a public-safe downloadable resume. Projects, experience, and skills each have a dedicated route under the primary domain.
+The portfolio uses plain HTML and CSS. Projects, experience, and skills each have a dedicated route, and the public résumé is available on every page. The pages load no JavaScript. The old service worker URL serves a one-time cleanup for browsers that cached the previous site.
 
 ## Typography
 
