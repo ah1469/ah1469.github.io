@@ -140,7 +140,7 @@ section + section { margin-top: 2.5rem; }
   gap: 1rem;
 }
 .section-heading {
-  background: var(--soft);
+  background: #e2e2e2;
   padding: .75rem 1rem;
   border-bottom: 1px solid var(--line);
 }
