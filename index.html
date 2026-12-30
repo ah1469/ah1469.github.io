@@ -3,14 +3,223 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#ffffff" />
-    <meta name="description" content="Adam Hemmouda's website is currently being worked on." />
-    <title>Under Construction | Adam Hemmouda</title>
-    <link rel="stylesheet" href="/maintenance.css?v=1" />
+    <meta name="theme-color" content="#0b0b0c" />
+    <meta name="description" content="Adam Hemmouda is a computer engineer and Army Signal Corps officer focused on embedded systems, FPGA design, manufacturing, and technical leadership." />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Adam H." />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; upgrade-insecure-requests" />
+    <link rel="canonical" href="https://adamhemmouda.com/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>Adam Hemmouda | Computer Engineer &amp; Technical Leader</title>
+    <link rel="stylesheet" href="/styles.css?v=8" />
   </head>
-  <body>
-    <main aria-labelledby="status-title">
-      <h1 id="status-title">This website is currently being worked on.</h1>
+  <body class="home-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="Adam Hemmouda home">
+        <span class="wordmark-mark optical-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Adam Hemmouda</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span>Menu</span><span class="menu-lines" aria-hidden="true"></span>
+      </button>
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <a href="/projects/">Projects</a>
+        <a href="/experience/">Experience</a>
+        <a href="/skills/">Skills</a>
+        <a class="nav-resume" href="/output/pdf/Adam_Hemmouda_Resume_Public.pdf?v=8" download>Résumé</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="illusion-hero" id="top">
+        <div class="hero-content">
+          <p class="eyebrow">Computer engineer</p>
+          <h1 class="kinetic-title"><span>Adam</span> <span>Hemmouda</span></h1>
+          <svg class="hero-traces" viewBox="0 0 480 144" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+            <defs>
+              <g id="trace-pair">
+                <path d="M8 10H128L214 96H320L406 10H470 M8 22H123L209 108H325L411 22H470"/>
+                <circle cx="5" cy="10" r="3"/><circle cx="5" cy="22" r="3"/>
+                <circle cx="473" cy="10" r="3"/><circle cx="473" cy="22" r="3"/>
+              </g>
+            </defs>
+            <use href="#trace-pair"/>
+            <use href="#trace-pair" transform="translate(0 24)"/>
+            <path d="M8 58H113L189 134H346L422 58H470 M8 70H108L178 140 M354 140L424 70H470"/>
+            <circle cx="5" cy="58" r="3"/><circle cx="5" cy="70" r="3"/>
+            <circle cx="473" cy="58" r="3"/><circle cx="473" cy="70" r="3"/>
+            <g transform="translate(266 38)">
+              <circle r="34" stroke-opacity=".45"/><circle r="26"/><circle r="5" fill="currentColor"/>
+              <path d="M-44 0H-12 M12 0H44 M0 -38V-12 M0 12V38"/>
+            </g>
+          </svg>
+          <div class="hero-deck">
+            <p>I’m a U.S. Army Signal Corps officer interested in embedded systems and FPGA design for defense and aerospace.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="/projects/">Explore projects</a>
+              <a class="button button-secondary" href="/output/pdf/Adam_Hemmouda_Resume_Public.pdf?v=8" download>Download résumé</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="Selected outcomes">
+        <div><strong>3D</strong><span>ball tracking on an FPGA</span></div>
+        <div><strong>170+</strong><span>participants in a training exercise I led</span></div>
+        <div><strong>127</strong><span>pages in a technical manual I wrote</span></div>
+      </section>
+
+      <section class="section-shell pcb-section" id="board-lab" aria-labelledby="board-title">
+        <header class="section-heading">
+          <div><p class="section-index">Interactive demo</p><h2 id="board-title">PCB layout</h2></div>
+          <p>Move across the board to follow the signal paths.</p>
+        </header>
+        <div class="pcb-workbench" id="pcb-workbench">
+          <div class="instrument-bar" aria-hidden="true">
+            <span>PCB_VIEW / TOP</span><span>LAYER 01–04</span><span>LIVE ROUTING</span>
+          </div>
+          <div class="pcb-viewport">
+            <svg class="pcb-diagram" viewBox="0 0 1000 560" role="img" aria-label="Animated illustrative printed circuit board with components, vias, and moving signals">
+              <defs>
+                <pattern id="pcb-grid" width="18" height="18" patternUnits="userSpaceOnUse">
+                  <circle cx="1" cy="1" r="1" fill="#77776f" opacity=".28" />
+                </pattern>
+                <pattern id="chip-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+                  <line x1="0" y1="0" x2="0" y2="9" stroke="#c724e8" stroke-width="3" opacity=".7" />
+                </pattern>
+                <filter id="pcb-glow" x="-40%" y="-40%" width="180%" height="180%">
+                  <feGaussianBlur stdDeviation="3" result="blur" />
+                  <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+                </filter>
+              </defs>
+              <rect class="pcb-board" x="14" y="14" width="972" height="532" rx="42" />
+              <rect x="26" y="26" width="948" height="508" rx="32" fill="url(#pcb-grid)" />
+
+              <g class="pcb-copper pcb-copper-bottom">
+                <path d="M92 170H220L278 228H398L462 292H612L690 214H910" />
+                <path d="M92 196H205L266 257H370L432 319H594L680 233H910" />
+                <path d="M92 394H238L310 322H440" />
+                <path d="M564 348H704L758 402H910" />
+                <path d="M510 112V184L560 234V348" />
+              </g>
+
+              <g class="pcb-copper pcb-copper-top">
+                <path id="route-a" d="M92 142H244L304 202H420L474 256H640L716 180H910" />
+                <path id="route-b" d="M92 366H214L286 294H420" />
+                <path id="route-c" d="M580 320H720L786 386H910" />
+                <path id="route-d" d="M332 92V156L390 214" />
+                <path id="route-e" d="M474 256V410H658L722 474H860" />
+                <path id="route-f" d="M526 256V148L590 84H760" />
+              </g>
+
+              <g class="pcb-signal-flow" filter="url(#pcb-glow)">
+                <path d="M92 142H244L304 202H420L474 256H640L716 180H910" />
+                <path d="M92 366H214L286 294H420" />
+                <path d="M580 320H720L786 386H910" />
+                <path d="M474 256V410H658L722 474H860" />
+              </g>
+
+              <g class="pcb-chip pcb-chip-main">
+                <rect x="410" y="190" width="180" height="180" rx="8" fill="url(#chip-hatch)" />
+                <rect x="432" y="212" width="136" height="136" rx="5" />
+                <text x="500" y="272">U1</text><text class="pcb-small" x="500" y="298">PROCESSOR</text>
+                <g class="chip-pins">
+                  <path d="M428 204H390M428 226H390M428 248H390M428 270H390M428 292H390M428 314H390M428 336H390M428 358H390" />
+                  <path d="M572 204H610M572 226H610M572 248H610M572 270H610M572 292H610M572 314H610M572 336H610M572 358H610" />
+                </g>
+              </g>
+
+              <g class="pcb-chip pcb-chip-secondary">
+                <rect x="220" y="300" width="112" height="96" rx="5" fill="url(#chip-hatch)" />
+                <rect x="238" y="318" width="76" height="60" rx="4" />
+                <text x="276" y="354">U2</text>
+              </g>
+
+              <g class="pcb-chip pcb-chip-secondary">
+                <rect x="700" y="86" width="134" height="96" rx="5" fill="url(#chip-hatch)" />
+                <rect x="718" y="104" width="98" height="60" rx="4" />
+                <text x="767" y="140">J4</text>
+              </g>
+
+              <g class="pcb-components">
+                <g transform="translate(120 116)"><rect width="54" height="24" /><text x="27" y="-8">R1</text></g>
+                <g transform="translate(190 116)"><rect width="54" height="24" /><text x="27" y="-8">C4</text></g>
+                <g transform="translate(630 164)"><rect width="54" height="24" /><text x="27" y="-8">R7</text></g>
+                <g transform="translate(700 286)"><rect width="54" height="24" /><text x="27" y="-8">C9</text></g>
+                <g transform="translate(760 286)"><rect width="54" height="24" /><text x="27" y="-8">R8</text></g>
+                <g transform="translate(348 420)"><rect width="54" height="24" /><text x="27" y="-8">Y1</text></g>
+                <g transform="translate(620 420)"><rect width="54" height="24" /><text x="27" y="-8">C12</text></g>
+              </g>
+
+              <g class="pcb-vias">
+                <circle cx="92" cy="142" r="11" /><circle cx="92" cy="366" r="11" />
+                <circle cx="286" cy="294" r="9" /><circle cx="390" cy="214" r="9" />
+                <circle cx="474" cy="256" r="10" /><circle cx="526" cy="256" r="10" />
+                <circle cx="580" cy="320" r="9" /><circle cx="716" cy="180" r="9" />
+                <circle cx="786" cy="386" r="9" /><circle cx="910" cy="180" r="11" />
+                <circle cx="910" cy="386" r="11" /><circle cx="722" cy="474" r="9" />
+              </g>
+
+              <g class="pcb-labels" aria-hidden="true">
+                <text x="52" y="62">AH-CTRL / REV 01</text><text x="790" y="516">BOARD EDGE</text>
+                <text x="70" y="130">J1</text><text x="920" y="168">J2</text><text x="920" y="374">J3</text>
+              </g>
+            </svg>
+          </div>
+          <span class="pcb-probe" aria-hidden="true"></span>
+          <div class="instrument-status" aria-hidden="true"><span>TOP COPPER</span><span>BOTTOM COPPER</span><span>SIGNAL ACTIVE</span></div>
+        </div>
+      </section>
+
+      <section class="scope-section" id="signal-lab" aria-labelledby="scope-title">
+        <canvas id="scope-display" class="scope-display" aria-hidden="true"></canvas>
+        <div class="scope-chrome" aria-hidden="true"><span>TRACE / LIVE</span><span id="scope-frequency">1.00 kHz</span><span id="scope-amplitude">1.20 V</span></div>
+        <div class="scope-copy">
+          <p class="section-index">Interactive demo</p>
+          <h2 id="scope-title">Oscilloscope</h2>
+          <p>Move left or right to change frequency, up or down to change amplitude.</p>
+        </div>
+      </section>
+
+      <section class="section-shell portal-section" aria-label="Explore the portfolio">
+        <div class="portal-grid optical-portals">
+          <a class="portal-card" href="/projects/">
+            <span class="portal-illusion illusion-lines" aria-hidden="true"></span>
+            <h2>Projects</h2>
+          </a>
+          <a class="portal-card" href="/experience/">
+            <span class="portal-illusion illusion-tunnel" aria-hidden="true"></span>
+            <h2>Experience</h2>
+          </a>
+          <a class="portal-card" href="/skills/">
+            <span class="portal-illusion illusion-rings" aria-hidden="true"></span>
+            <h2>Skills</h2>
+          </a>
+        </div>
+      </section>
+
+      <section class="contact-section optical-contact" id="contact">
+        <h2>Contact</h2>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:ah1469@rit.edu">Email Adam</a>
+          <a class="button button-secondary" href="https://www.linkedin.com/in/ah1469/" rel="me noreferrer">LinkedIn</a>
+          <a class="button button-secondary" href="https://github.com/ah1469" rel="me noreferrer">GitHub</a>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year">2026</span> Adam Hemmouda</p>
+      <button id="install-app" type="button" hidden>Install portfolio</button>
+      <p id="install-note" class="install-note" role="status" aria-live="polite"></p>
+      <a href="#top">Back to top</a>
+    </footer>
+    <script src="/app.js?v=8" defer></script>
   </body>
 </html>

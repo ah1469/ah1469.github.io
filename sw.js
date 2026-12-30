@@ -1,12 +1,12 @@
-const CACHE_NAME = 'adam-portfolio-v3';
+const CACHE_NAME = 'adam-portfolio-v8';
 const APP_SHELL = [
   '/',
   '/index.html',
   '/projects/',
   '/experience/',
   '/skills/',
-  '/styles.css',
-  '/app.js',
+  '/styles.css?v=8',
+  '/app.js?v=8',
   '/manifest.webmanifest',
   '/favicon.svg',
   '/assets/fonts/LiberationSans-Regular.ttf',
@@ -14,7 +14,7 @@ const APP_SHELL = [
   '/assets/fonts/LiberationSans-Bold.ttf',
   '/assets/fonts/LiberationSans-BoldItalic.ttf',
   '/assets/fonts/LICENSE-Liberation-Sans.txt',
-  '/output/pdf/Adam_Hemmouda_Resume_Public.pdf'
+  '/output/pdf/Adam_Hemmouda_Resume_Public.pdf?v=8'
 ];
 
 self.addEventListener('install', (event) => {
@@ -44,10 +44,10 @@ self.addEventListener('fetch', (event) => {
   }
 
   event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request).then((response) => {
+    fetch(event.request).then((response) => {
       const copy = response.clone();
       caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
       return response;
-    }))
+    }).catch(() => caches.match(event.request))
   );
 });

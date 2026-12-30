@@ -130,8 +130,8 @@ def build():
             leading=10.5, textColor=INK,
         ),
         "skill": ParagraphStyle(
-            "Skill", parent=base["Normal"], fontName=FONT_REGULAR, fontSize=7.8,
-            leading=9.7, textColor=INK,
+            "Skill", parent=base["Normal"], fontName=FONT_REGULAR, fontSize=8.7,
+            leading=11.2, textColor=INK,
         ),
         "role": ParagraphStyle(
             "Role", parent=base["Normal"], fontName=FONT_REGULAR, fontSize=8.7,
@@ -142,8 +142,8 @@ def build():
             leading=9.4, textColor=MUTED, alignment=TA_RIGHT,
         ),
         "bullet": ParagraphStyle(
-            "Bullet", parent=base["Normal"], fontName=FONT_REGULAR, fontSize=8.0,
-            leading=9.8, textColor=INK, leftIndent=12, firstLineIndent=-7,
+            "Bullet", parent=base["Normal"], fontName=FONT_REGULAR, fontSize=8.7,
+            leading=10.8, textColor=INK, leftIndent=12, firstLineIndent=-7,
             bulletIndent=0, spaceBefore=1.2,
         ),
     }
@@ -172,7 +172,7 @@ def build():
 
     story += section("Profile", styles)
     story.append(Paragraph(
-        "Computer engineering graduate and U.S. Army Signal Corps officer with hands-on experience in FPGA design, embedded systems, networked applications, electronics manufacturing, technical documentation, and cross-team leadership. Brings disciplined systems thinking to defense and aerospace engineering challenges.",
+        "Computer engineer and U.S. Army Signal Corps officer with experience in FPGA design and electronics manufacturing. Interested in embedded systems for defense and aerospace.",
         styles["body"],
     ))
 
@@ -191,16 +191,17 @@ def build():
     ]))
     story.append(education)
 
-    story += section("Core Capabilities", styles)
+    story += section("Technical Skills", styles)
     skill_rows = [
-        ("Embedded & Digital", "C/C++, VHDL, FPGA development, microcontrollers, RTOS, state machines, HDL simulation"),
-        ("Signals & Electronics", "DSP, sampling, digital filtering, RF PCB design, signal conditioning, A/D and D/A conversion"),
-        ("Software & Networking", "Python, Java, Assembly, MATLAB, TCP/IP, SQL, LAN/WAN, system integration"),
-        ("Engineering Tools", "Quartus II, Multisim, STM32CubeIDE, Code Composer Studio, Eclipse, Git/GitHub"),
+        ("Embedded systems", "C/C++, microcontrollers, RTOS"),
+        ("FPGA design", "VHDL, HDL simulation, Quartus II"),
+        ("Signals & electronics", "DSP, RF PCB design, signal conditioning"),
+        ("Software & tools", "Python, MATLAB, Git"),
+        ("Networking", "TCP/IP, LAN/WAN"),
     ]
     skills_table = Table(
         [[Paragraph(f"<b>{label}</b>", styles["skill"]), Paragraph(value, styles["skill"])] for label, value in skill_rows],
-        colWidths=[1.35 * inch, 5.65 * inch],
+        colWidths=[1.5 * inch, 5.5 * inch],
     )
     skills_table.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
