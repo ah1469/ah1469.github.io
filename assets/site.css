@@ -66,7 +66,6 @@ header a, header nav, aside a, .section-heading a {
   gap: .65rem;
 }
 .brand { padding-left: 2rem; font-size: 1.125rem; font-weight: 700; letter-spacing: -.03em; }
-.brand svg { width: 2.4rem; height: 1.75rem; }
 header nav { margin-left: var(--gutter); gap: clamp(1.5rem, 3vw, 3rem); }
 header nav a { height: 100%; color: var(--muted); font-size: .975rem; }
 header nav a:hover, header nav [aria-current] {
@@ -174,8 +173,7 @@ dd { padding: .25rem 0 1.5rem; border-bottom: 1px solid var(--line); }
   :root { --bar: 7rem; --gutter: 5vw; }
   body { display: flex; flex-direction: column; }
   header { grid-template-columns: 1fr auto; grid-template-rows: 4rem 3rem; }
-  .brand { padding-left: var(--gutter); gap: .5rem; font-size: 1rem; }
-  .brand svg { width: 2rem; }
+  .brand { padding-left: var(--gutter); font-size: 1rem; }
   .resume { margin-right: var(--gutter); padding: .5rem .7rem; gap: .4rem; font-size: .875rem; }
   header nav { grid-area: 2 / 1 / 3 / -1; margin: 0 var(--gutter); justify-content: space-between; gap: .25rem; }
   header nav a { font-size: .925rem; }
@@ -189,8 +187,4 @@ dd { padding: .25rem 0 1.5rem; border-bottom: 1px solid var(--line); }
   h2 { font-size: 1.2rem; }
   .project { gap: .75rem; }
   .job { align-items: start; flex-direction: column; gap: .25rem; }
-}
-
-@media (max-width: 22rem) {
-  .brand svg { display: none; }
 }
